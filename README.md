@@ -7,3 +7,4 @@ Taller interactivo en 3D para armar y decorar casas de pan de jengibre: un hanok
 - «Sorpréndeme» decora la casa sola y «Tomar foto» crea una imagen para guardar.
 
 Todo está en `index.html`. La casita se guarda en el navegador de cada persona. Usa [three.js](https://threejs.org) desde cdnjs, así que necesita conexión a internet.
+Feliz año
